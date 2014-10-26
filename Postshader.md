@@ -1,1 +1,6 @@
-TODO
+* PostShader()
+* refreshScreenSize(w, h)
+* addEffect(shaderName, ...)
+* removeEffect(shaderName)
+* toggleEffect(shaderName, ...)
+* drawWith(canvas)
