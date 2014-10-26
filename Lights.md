@@ -1,1 +1,10 @@
-TODO
+
+* setPosition(x, y, z)
+* getPosition()
+* setColor(red, green, blue)
+* setRange(range)
+* setDirection(direction)
+* setAngle(angle)
+* setSmooth(smooth)
+* setGlowSize(size)
+* setGlowStrength(strength)
