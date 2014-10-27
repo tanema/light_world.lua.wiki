@@ -2,7 +2,7 @@
 
 ```lua
 local LightWorld = require 'lib/light_world.lua'
-local lightworld = LightWorld({
+local lightWorld = LightWorld({
  -- options here
 })
 ```
