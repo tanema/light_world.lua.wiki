@@ -1,10 +1,28 @@
+### setPosition(x, y, z)
+_z not required param_
+sets the position of the light
 
-* setPosition(x, y, z)
-* getPosition()
-* setColor(red, green, blue)
-* setRange(range)
-* setDirection(direction)
-* setAngle(angle)
-* setSmooth(smooth)
-* setGlowSize(size)
-* setGlowStrength(strength)
+### getPosition()
+_**returns**: light position x, y, z
+gets the lights position
+
+### setColor(red, green, blue)
+sets the rgb color or the light
+
+### setRange(range)
+sets the radius range of the light
+
+### setDirection(direction)
+sets the direction the light is facing in degrees
+
+### setAngle(angle)
+sets the slice size 0 -> 360, 360 meaning light going out in all directions, 15 means a 15 degree angle going out in the set direction
+
+### setSmooth(smooth)
+shadow smoothing only positive numbers
+
+### setGlowSize(size)
+the size of the brightest part of the light (the "bulb"), values from 0 to 1 (percent of the light that glows)
+
+### setGlowStrength(strength)
+how much brighter the brightest part of the light (the "bulb") is
