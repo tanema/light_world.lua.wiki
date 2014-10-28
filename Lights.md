@@ -4,7 +4,7 @@ _z not required param_
 sets the position of the light
 
 ### getPosition()
-_**returns**: light position x, y, z
+_**returns**: light position x, y, z_
 
 gets the lights position
 
