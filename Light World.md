@@ -10,7 +10,7 @@ local lightWorld = LightWorld({
 Available Options
 * ambient - **required** the color of the darkness
 * drawBackground - **required** callback for drawing the background
-* drawForground - **required** callback for drawing the forground objects
+* drawForeground - **required** callback for drawing the forground objects
 * refractionStrength - how strong the world refraction is
 * reflectionStrength - how string reflection is
 * reflectionVisibility - how visible the reflections are
@@ -37,7 +37,7 @@ Creates a new light at position (x, y) with color (red, green, blue) with a shin
 ### :clearLights()
 Clears all lights from the world
 
-### :clearBodys()
+### :clearBodies()
 Clears all shadow bodies from the world
 
 ### :clear()
