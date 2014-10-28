@@ -1,7 +1,7 @@
 ### LightWorld(options)
 
 ```lua
-local LightWorld = require 'directory' --the directory you've placed the files in (in this repo it's "lib")
+local LightWorld = require 'lib' --the directory you've placed the files in (in this repo it's "lib")
 local lightWorld = LightWorld({
  -- options here
 })
