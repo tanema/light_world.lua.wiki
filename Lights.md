@@ -1,9 +1,11 @@
 ### setPosition(x, y, z)
 _z not required param_
+
 sets the position of the light
 
 ### getPosition()
 _**returns**: light position x, y, z
+
 gets the lights position
 
 ### setColor(red, green, blue)
