@@ -122,3 +122,8 @@ get number of lights
 _**returns** Light_
 
 Get light number n
+
+### :remove(Body|Light)
+_***returns*** bool true if succeeded false if not_
+
+remove the item from the light world, you can pass in either a light or a shadow body.
