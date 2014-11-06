@@ -28,3 +28,6 @@ the size of the brightest part of the light (the "bulb"), values from 0 to 1 (pe
 
 ### :setGlowStrength(strength)
 how much brighter the brightest part of the light (the "bulb") is
+
+### :setVisible(is_visible)
+allows the light to be turned on and off by setting if it is visible or not
