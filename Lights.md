@@ -15,10 +15,10 @@ sets the rgb color or the light
 sets the radius range of the light
 
 ### :setDirection(direction)
-sets the direction the light is facing in degrees
+sets the direction the light is facing in radians
 
 ### :setAngle(angle)
-sets the slice size 0 -> 360, 360 meaning light going out in all directions, 15 means a 15 degree angle going out in the set direction
+sets the slice size 0 -> Tau (2*pi), Tau meaning light going out in all directions, 0.1 means a 0.1 radian angle going out in the set direction
 
 ### :setSmooth(smooth)
 shadow smoothing only positive numbers
