@@ -9,15 +9,11 @@ local lightWorld = LightWorld({
 
 Available Options
 * ambient - **required** the color of the darkness
-* drawBackground - **required** callback for drawing the background
-* drawForeground - **required** callback for drawing the forground objects
 * refractionStrength - how strong the world refraction is
 * reflectionStrength - how string reflection is
 * reflectionVisibility - how visible the reflections are
 * blur - the amount the shadows are blurred (this makes them seem a bit more natural)
 * glowBlur - the amount that glowing object lights are blurred
-
-_The reason the callbacks are used for the foreground and background is that the background needs to be drawn first, then the shadows overtop of it then the foreground then the light effects on the foreground objects. Using callbacks like this makes so that the developer does not have to call many methods for unknown reasons._
 
 ### :refreshScreenSize(width, height)
 _defaults: (love.graphics.getWidth(), love.graphics.getHeight())_
@@ -42,14 +38,6 @@ Clears all shadow bodies from the world
 
 ### :clear()
 Clears all shadows and bodies from the world
-
-### :setBackgroundMethod(fn)
-_defaults: (empty function)_
-
-Sets the callback for drawing the background
-
-### :setForegroundMethod(fn)
-_defaults: (empty function)_
 
 Sets the callback for drawing the foreground
 
@@ -82,6 +70,12 @@ _defaults: width=image_width, height=image_height, ox=0, oy=0_
 _**returns** Body_
 
 new shadowbody from an image at point x,y with size of width,height and an offset point of ox,oy
+
+### :newAnimationGrid(image, x, y)
+
+_**returns** Body_
+
+new shadowbody from an image at point x,y this will not yet draw though if you dont add an animation to it.
 
 ### :newRefraction(normal_map, x, y, width, height)
 _**returns** Body_
