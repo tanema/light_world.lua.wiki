@@ -36,6 +36,9 @@ This will refresh the canvas sizes needed for postshader rendering. If you are u
 ### :addEffect(shaderName, ...)
 adds the postshader by the shader name and the rest of the arguments are those that are delegated to the postshader
 
+shaderName refers to the shader file name to user so if it is scanlines.glsl the shader name will be "scanlines"
+The arguments correspond to the extern variables in the shaders, in order. (variables like screen are filled in automtically by the postshader)
+
 ### :removeEffect(shaderName)
 remove postshader from being active by name
 
