@@ -10,9 +10,9 @@ local lightWorld = LightWorld({
 Available Options
 * ambient - **required** the color of the darkness
 * refractionStrength - how strong the world refraction is
-* reflectionStrength - how string reflection is
+* reflectionStrength - how strong reflection is
 * reflectionVisibility - how visible the reflections are
-* blur - the amount the shadows are blurred (this makes them seem a bit more natural)
+* shadowblur - the amount the shadows are blurred (this makes them seem a bit more natural)
 * glowBlur - the amount that glowing object lights are blurred
 
 ### :refreshScreenSize(width, height)
@@ -42,7 +42,6 @@ Clears all shadows and bodies from the world
 Sets the callback for drawing the foreground
 
 ### :setAmbientColor(red, green, blue)
-### :setBlur(blur)
 ### :setShadowBlur(blur)
 ### :setGlowStrength(strength)
 ### :setRefractionStrength(strength)
